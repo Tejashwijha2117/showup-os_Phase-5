@@ -1,0 +1,78 @@
+SHOWUP OS — Phase 5 verification (sandbox)
+Date: 2026-11-25
+Phase 4 regression suite:
+test_apply_plan (__main__.Tests.test_apply_plan) ... ok
+test_auth (__main__.Tests.test_auth) ... ok
+test_budget_alert (__main__.Tests.test_budget_alert) ... ok
+test_capacity (__main__.Tests.test_capacity) ... ok
+test_changed_campaign (__main__.Tests.test_changed_campaign) ... ok
+test_create_campaign (__main__.Tests.test_create_campaign) ... ok
+test_diagnostics (__main__.Tests.test_diagnostics) ... ok
+test_experiment (__main__.Tests.test_experiment) ... ok
+test_filter (__main__.Tests.test_filter) ... ok
+test_forecasts (__main__.Tests.test_forecasts) ... ok
+test_health (__main__.Tests.test_health) ... ok
+test_history (__main__.Tests.test_history) ... ok
+test_invalid (__main__.Tests.test_invalid) ... ok
+test_preview (__main__.Tests.test_preview) ... ok
+test_rate_validation (__main__.Tests.test_rate_validation) ... ok
+test_scenario (__main__.Tests.test_scenario) ... ok
+test_snapshot (__main__.Tests.test_snapshot) ... ok
+test_task_and_outcome (__main__.Tests.test_task_and_outcome) ... ok
+test_task_insight (__main__.Tests.test_task_insight) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 2.130s
+
+OK
+
+Phase 5 integration suite: scripted model except mocked HTTP transport fixture; real SQLite and shared engine. No live Gemini calls.
+test_01_attendees (__main__.Tests.test_01_attendees) ... ok
+test_02_registrations (__main__.Tests.test_02_registrations) ... ok
+test_03_cpa (__main__.Tests.test_03_cpa) ... ok
+test_04_compare (__main__.Tests.test_04_compare) ... ok
+test_05_snapshot (__main__.Tests.test_05_snapshot) ... ok
+test_06_target_revision (__main__.Tests.test_06_target_revision) ... ok
+test_07_duplicates (__main__.Tests.test_07_duplicates) ... ok
+test_08_funnel (__main__.Tests.test_08_funnel) ... ok
+test_09_followup (__main__.Tests.test_09_followup) ... ok
+test_10_changed_campaign (__main__.Tests.test_10_changed_campaign) ... ok
+test_11_budget (__main__.Tests.test_11_budget) ... ok
+test_12_forecast (__main__.Tests.test_12_forecast) ... ok
+test_13_capacity (__main__.Tests.test_13_capacity) ... ok
+test_14_reallocation (__main__.Tests.test_14_reallocation) ... ok
+test_15_missing (__main__.Tests.test_15_missing) ... ok
+test_16_causality (__main__.Tests.test_16_causality) ... ok
+test_17_experiment (__main__.Tests.test_17_experiment) ... ok
+test_18_task_create (__main__.Tests.test_18_task_create) ... ok
+test_19_task_decline (__main__.Tests.test_19_task_decline) ... ok
+test_20_task_update_persist (__main__.Tests.test_20_task_update_persist) ... ok
+test_21_context_filter (__main__.Tests.test_21_context_filter) ... ok
+test_22_unfamiliar_credit (__main__.Tests.test_22_unfamiliar_credit) ... ok
+test_23_open_tasks (__main__.Tests.test_23_open_tasks) ... ok
+test_24_confirmation_isolation (__main__.Tests.test_24_confirmation_isolation) ... ok
+test_25_stale_update (__main__.Tests.test_25_stale_update) ... ok
+test_26_no_grounding (__main__.Tests.test_26_no_grounding) ... ok
+test_27_no_key (__main__.Tests.test_27_no_key) ... ok
+test_28_invalid_tool (__main__.Tests.test_28_invalid_tool) ... ok
+test_29_simulated_outcomes (__main__.Tests.test_29_simulated_outcomes) ... ok
+test_30_bad_rate (__main__.Tests.test_30_bad_rate) ... ok
+test_31_daily_attendance (__main__.Tests.test_31_daily_attendance) ... ok
+test_32_abandonment (__main__.Tests.test_32_abandonment) ... ok
+test_33_ledger (__main__.Tests.test_33_ledger) ... ok
+test_34_provider_protocol (__main__.Tests.test_34_provider_protocol) ... ok
+test_35_full_changed_data_workflow (__main__.Tests.test_35_full_changed_data_workflow) ... ok
+test_36_request_quota (__main__.Tests.test_36_request_quota) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.966s
+
+OK
+Offline chat handler latency (scripted model, not network): median 19.0 ms; max 211 ms; n=35
+
+JavaScript syntax: PASS (node --check).
+Python syntax: PASS (py_compile).
+Uvicorn startup and /health HTTP: PASS.
+Browser navigation: BLOCKED (ERR_BLOCKED_BY_ADMINISTRATOR).
+Live LLM evaluation: NOT RUN (GEMINI_API_KEY absent).
+Actual Render deployment: NOT PERFORMED.
